@@ -4,7 +4,7 @@ Esta práctica pertenece a la asignatura _Tipología y Ciclo de los Datos_ impar
 
 Para esta segunda práctica, el conjunto de datos seleccionado contiene diferentes datos sobre los jugadores de futbol que se encuentran en el videojuego FIFA 18 y que corresponden a las diferentes características de estos jugadores dentro del juego, así como su salario o el club al que pertenecen. 
 
-El conjunto de datos original, se ha obtenido de la pagina web Kaggle, con el nombre ["Fifa 18 More Complete Player Dataset"].(https://www.kaggle.com/kevinmh/fifa-18-more-complete-player-dataset)
+El conjunto de datos original, se ha obtenido de la pagina web Kaggle, con el nombre ["Fifa 18 More Complete Player Dataset".](https://www.kaggle.com/kevinmh/fifa-18-more-complete-player-dataset)
 
 ## Miembros Desarrolladores
 La práctica ha sido desarrollada por los alumnos **Mikel Laburu Haro** y **Unai Mateos Corral**.
