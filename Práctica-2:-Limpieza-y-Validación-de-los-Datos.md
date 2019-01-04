@@ -10,12 +10,18 @@ El conjunto de datos original, se ha obtenido de la pagina web Kaggle, con el no
 La práctica ha sido desarrollada por los alumnos **Mikel Laburu Haro** y **Unai Mateos Corral**.
 
 ## Estructura del Repositorio
-El repositorio, contiene los documentos han sido generados a lo largo de la practica:
+El repositorio, contiene los documentos que han sido generados a lo largo de la practica:
 
-.rmd:
-.pdf:
-.csv:
+* MLaburuUmateos.Rmd: El archivo que contiene el código en r, que contiene las técnicas y análisis realizado al conjunto de datos. 
+* MLaburuUMateos.pdf: Documento pdf de la práctica.
+* FIFA.csv: Dataset original en formato "csv".
 
 ## Manual de Usuario
+Para ejecutar el código de r, es necesario descargarse el archivo rmarkdown, es decir el documento con extensión .Rmd y abrirlo en un entorno compatible con el mismo. En su caso, se recomienda Rstudio.
+
+Para poder ejecutarlo, sera necesario tener disponibles los siguientes paquetes:
+* VIM
+* GGPLOT2
+* ...
 
 ## Recursos
