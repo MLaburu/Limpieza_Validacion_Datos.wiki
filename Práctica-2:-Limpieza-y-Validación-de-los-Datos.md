@@ -22,7 +22,8 @@ Para ejecutar el código de r, es necesario descargarse el archivo rmarkdown, es
 
 Para poder ejecutarlo, sera necesario tener disponibles los siguientes paquetes:
 * VIM
-* GGPLOT2
-* ...
+* ggplot2
+* nortest
+* pROC
 
 ## Recursos
